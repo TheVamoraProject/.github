@@ -40,8 +40,6 @@ Vamora is constantly evolving, with new projects and experiments being developed
   </tr>
   <tr>
     <td align="center"><b><a href="https://github.com/TheVamoraProject/VamoraWeather">VamoraWeather</a></b><br>Weather application for the Vamora ecosystem.</td>
-    <td align="center"></td>
-        <td align="center"><b><a href="https://github.com/TheVamoraProject/mosaic">Mosaic</a></b><br>A Package manager for VamoraOS (coming soon)</td>
-    <td align="center"></td>
+    <td align="center"><b><a href="https://github.com/TheVamoraProject/mosaic">Mosaic</a></b><br>A Package manager for VamoraOS (coming soon)</td>
   </tr>
 </table>
